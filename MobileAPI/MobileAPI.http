@@ -1,0 +1,6 @@
+@LanTian.Solution.Core.SmartParkMobileAPI_HostAddress = http://localhost:5004
+
+GET {{LanTian.Solution.Core.SmartParkMobileAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
